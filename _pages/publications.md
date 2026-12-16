@@ -30,7 +30,14 @@ author_profile: true
 <p class="pub-note">We aim to conduct meaningful research in data intelligence and share our work at leading venues.</p>
 <p class="pub-note"><span class="dilab-author">DILAB members</span> · * Corresponding author · † Equal contribution</p>
 
-<div class="pub-section">Preprints</div>
+<div class="pub-section">Preprints (to be updated soon)</div>
+
+<details class="pub-more">
+
+<summary>
+  <span class="show-label">Show more preprints</span>
+  <span class="hide-label">Show less</span>
+</summary>
 
 <div class="pub-item">
 
@@ -54,28 +61,11 @@ author_profile: true
 
 <div class="pub-item">
 
-<div class="pub-title">[J] GLaD: Global and Label-aware Document Modeling with Heterogeneous Graphs for Multi-Label Text Classification</div>
+<div class="pub-title">[J] Survey on Heterogeneous Graph Embedding: From the Perspective of Embedding Spaces</div>
 
-<div class="pub-authors"><span class="dilab-author">Soohwan Jeong</span>, <span class="dilab-author">Jongmin Park</span>, Susik Yoon*, and <span class="dilab-author">Sungsu Lim</span>*</div>
+<div class="pub-authors"><span class="dilab-author">Seunghoon Han</span>, <span class="dilab-author">Junghyun Oh</span>, <span class="dilab-author">Beomjin Kim</span>, <span class="dilab-author">Jongmin Park</span>, and <span class="dilab-author">Sungsu Lim</span>*</div>
 
-<div class="pub-venue">Knowledge-Based Systems, Under Review</div>
-
-</div>
-
-<details class="pub-more">
-
-<summary>
-  <span class="show-label">Show more preprints</span>
-  <span class="hide-label">Show less</span>
-</summary>
-
-<div class="pub-more-content">
-
-<div class="pub-title">[J] Beyond Direct AI Exposure: Measuring Network-Mediated Labor Risk Through Multilayer Occupational Networks</div>
-
-<div class="pub-authors"><span class="dilab-author">Soyoung Park</span>†, <span class="dilab-author">Junghyun Oh</span>†, <span class="dilab-author">Minkyung Song</span>, <span class="dilab-author">Jin-woo Lee</span>, Jincheul Jang, and <span class="dilab-author">Sungsu Lim</span>*</div>
-
-<div class="pub-venue">EPJ Data Science, Under Review</div>
+<div class="pub-venue">Journal of Big Data, Submitted</div>
 
 </div>
 
@@ -95,37 +85,37 @@ author_profile: true
 
 <div class="pub-authors"><span class="dilab-author">Jaewook Seol</span>, Hyejin Lee, and <span class="dilab-author">Sungsu Lim</span>*</div>
 
-<div class="pub-venue">In Preparation</div>
+<div class="pub-venue">Scientific Reports, Submitted</div>
+
+</div>
+
+<div class="pub-more-content">
+
+<div class="pub-title">[J] Beyond Direct AI Exposure: Measuring Network-Mediated Labor Risk Through Multilayer Occupational Networks</div>
+
+<div class="pub-authors"><span class="dilab-author">Soyoung Park</span>†, <span class="dilab-author">Junghyun Oh</span>†, <span class="dilab-author">Minkyung Song</span>, <span class="dilab-author">Jin-woo Lee</span>, Jincheul Jang, and <span class="dilab-author">Sungsu Lim</span>*</div>
+
+<div class="pub-venue">Scientific Reports, In Preparation</div>
 
 </div>
 
 <div class="pub-item">
 
-<div class="pub-title">[J] Survey on Heterogeneous Graph Embedding: From the Perspective of Embedding Spaces</div>
+<div class="pub-title">[J] GLaD: Global and Label-aware Document Modeling with Heterogeneous Graphs for Multi-Label Text Classification</div>
 
-<div class="pub-authors"><span class="dilab-author">Seunghoon Han</span>, <span class="dilab-author">Junghyun Oh</span>, <span class="dilab-author">Beomjin Kim</span>, <span class="dilab-author">Jongmin Park</span>, David Yoon Suk Kang, Dongwon Lee, and <span class="dilab-author">Sungsu Lim</span>*</div>
+<div class="pub-authors"><span class="dilab-author">Soohwan Jeong</span>, <span class="dilab-author">Jongmin Park</span>, Susik Yoon*, and <span class="dilab-author">Sungsu Lim</span>*</div>
 
-<div class="pub-venue">In Preparation</div>
-
-</div>
-
-<div class="pub-item">
-
-<div class="pub-title">[J] (Work on topological water networks)</div>
-
-<div class="pub-authors">Re Gin Jeoung et al.</div>
-
-<div class="pub-venue">In Preparation</div>
+<div class="pub-venue">IEEE Access, In Preparation</div>
 
 </div>
 
 <div class="pub-item">
 
-<div class="pub-title">[C] (Work on traffic forecasting)</div>
+<div class="pub-title">[J] Molecular Dynamics–Derived Amino Acid Hydration Priors for Candidate Generation in Protein Crystal Water Prediction</div>
 
-<div class="pub-authors"><span class="dilab-author">Seunghoon Han</span>, <span class="dilab-author">Junghyun Oh</span>, <span class="dilab-author">Jongmin Park</span>, and <span class="dilab-author">Sungsu Lim</span>*</div>
+<div class="pub-authors">Re Gin Jeoung†, <span class="dilab-author">Seunghoon Han</span>†, <span class="dilab-author">Junghyun Oh</span>†, <span class="dilab-author">Sungsu Lim</span>*, and Nam Sook Kang*</div>
 
-<div class="pub-venue">Top-tier Conference · Regular Paper · Submitted</div>
+<div class="pub-venue">Journal of Cheminformatics, In Preparation</div>
 
 </div>
 
@@ -136,6 +126,16 @@ author_profile: true
 <div class="pub-authors"><span class="dilab-author">Seunghoon Han</span>, <span class="dilab-author">Junghyun Oh</span>, <span class="dilab-author">Jin-woo Lee</span>, and <span class="dilab-author">Sungsu Lim</span>*</div>
 
 <div class="pub-venue">Top-tier Conference · Regular Paper · Submitted</div>
+
+</div>
+
+<div class="pub-item">
+
+<div class="pub-title">[C] (Work on traffic forecasting)</div>
+
+<div class="pub-authors"><span class="dilab-author">Seunghoon Han</span>, <span class="dilab-author">Junghyun Oh</span>, <span class="dilab-author">Jongmin Park</span>, and <span class="dilab-author">Sungsu Lim</span>*</div>
+
+<div class="pub-venue">Top-tier Conference · Regular Paper · In Preparation</div>
 
 </div>
 
@@ -175,37 +175,7 @@ author_profile: true
 
 <div class="pub-authors"><span class="dilab-author">Minkyung Song</span>, <span class="dilab-author">Jin-woo Lee</span>*, and <span class="dilab-author">Sungsu Lim</span>*</div>
 
-<div class="pub-venue">Top-tier Conference · Short Paper · In Preparation</div>
-
-</div>
-
-<div class="pub-item">
-
-<div class="pub-title">[C] (Work on continual multi-agent reasoning)</div>
-
-<div class="pub-authors"><span class="dilab-author">Jin-woo Lee</span>†, <span class="dilab-author">Minkyung Song</span>†, et al.</div>
-
-<div class="pub-venue">Top-tier Conference · Short Paper · In Preparation</div>
-
-</div>
-
-<div class="pub-item">
-
-<div class="pub-title">[C] (Work on heterogeneous GNNs)</div>
-
-<div class="pub-authors"><span class="dilab-author">Jongmin Park</span>, <span class="dilab-author">Seunghoon Han</span>, Junhyeong Lee, <span class="dilab-author">Sungsu Lim</span>, and Seunghwa Ryu*</div>
-
-<div class="pub-venue">Top-tier Conference · Regular Paper · In Preparation</div>
-
-</div>
-
-<div class="pub-item">
-
-<div class="pub-title">[P] (Work on retrieval-augmented classification with LLM)</div>
-
-<div class="pub-authors"><span class="dilab-author">Chanuk Lim</span>†, Gwangseon Jang†, Kyong-Ha Lee, Sangkeun Jung, and <span class="dilab-author">Sungsu Lim</span>*</div>
-
-<div class="pub-venue">Preprint</div>
+<div class="pub-venue">Top-tier Conference · Short Paper · Submitted</div>
 
 </div>
 
