@@ -30,7 +30,8 @@ author_profile: true
 <p class="pub-note">We aim to conduct meaningful research in data intelligence and share our work at leading venues.</p>
 <p class="pub-note"><span class="dilab-author">DILAB members</span> · * Corresponding author · † Equal contribution</p>
 
-<div class="pub-section">Preprints (to be updated soon)</div>
+<div class="pub-section">Preprints</div>
+<div class="pub-venue">This section will be updated soon.</div>
 
 <details class="pub-more">
 
