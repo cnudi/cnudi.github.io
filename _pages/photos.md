@@ -86,12 +86,13 @@ author_profile: true
 A collection of moments from conferences and activities with DILAB members.
 </p>
 
-<div class="photo-section">With DILAB Alumni at a CNU CSE Event</div>
+<div class="photo-section">Catching Up with DILAB Alumni</div>
 
-<div class="photo-meta">Daejeon, Korea · November 2026</div>
+<div class="photo-meta">Daejeon, Korea · November-December 2026</div>
 
 <div class="photo-grid">
-  <img src="/images/photos/alumni-2026-1.jpg" alt="CNU CSE Event 2026">
+  <img src="/images/photos/alumni-2026-1.jpg" alt="Alumni 2026">
+  <img src="/images/photos/alumni-2026-2.jpg" alt="Alumni 2026">
 </div>
 
 
