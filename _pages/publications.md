@@ -62,7 +62,7 @@ author_profile: true
 
 <div class="pub-item">
 
-<div class="pub-title">[J] Survey on Heterogeneous Graph Embedding: From the Perspective of Embedding Spaces</div>
+<div class="pub-title">[J] Survey on Heterogeneous Graph Representation Learning: From the Perspective of Embedding Spaces</div>
 
 <div class="pub-authors"><span class="dilab-author">Seunghoon Han</span>, <span class="dilab-author">Junghyun Oh</span>, <span class="dilab-author">Beomjin Kim</span>, <span class="dilab-author">Jongmin Park</span>, and <span class="dilab-author">Sungsu Lim</span>*</div>
 
@@ -82,7 +82,7 @@ author_profile: true
 
 <div class="pub-item">
 
-<div class="pub-title">[J] UNITE: Unified Table Extraction Pipeline for XML Structuring in Scientific Documents</div>
+<div class="pub-title">[J] Unified cell-level table extraction for multimodal table question answering</div>
 
 <div class="pub-authors"><span class="dilab-author">Jaewook Seol</span>, Hyejin Lee, and <span class="dilab-author">Sungsu Lim</span>*</div>
 
