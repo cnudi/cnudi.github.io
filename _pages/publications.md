@@ -178,9 +178,9 @@ author_profile: true
 
 <div class="pub-item">
 
-<div class="pub-title">[C] (Work on KV cache translation)</div>
+<div class="pub-title">[C28] (Work on KV cache translation)</div>
 
-<div class="pub-authors"><span class="dilab-author">Jin-woo Lee</span>, <span class="dilab-author">Minkyung Song</span>†, <span class="dilab-author">Junghyun Oh</span>†, <span class="dilab-author">Seunghoon Han</span>, Gwangseon Jang, <span class="dilab-author">Soyoung Park</span>, and <span class="dilab-author">Sungsu Lim</span></div>
+<div class="pub-authors"><span class="dilab-author">Jin-woo Lee</span>, <span class="dilab-author">Minkyung Song</span>, <span class="dilab-author">Junghyun Oh</span>, <span class="dilab-author">Seunghoon Han</span>, Gwangseon Jang, <span class="dilab-author">Soyoung Park</span>, and <span class="dilab-author">Sungsu Lim</span>*</div>
 
 <div class="pub-venue">ICLR 2027 · Regular Paper · Acceptance Rate: ~24%</div>
 
