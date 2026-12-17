@@ -350,7 +350,7 @@ was presented at <em><a href="https://cikm2026.diag.uniroma1.it/">CIKM 2026</a><
 
 <div class="news-item">
 <span class="news-date">2026.07</span>
-🎉 Our paper on <strong>uncertainty quantification for GNNs</strong>
+🎉 Our paper on <strong>quantile-free uncertainty quantification for GNNs</strong>
 was presented at <em><a href="https://icml.cc/Conferences/2026">ICML 2026</a></em>.
 </div>
 
