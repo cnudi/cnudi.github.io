@@ -306,15 +306,16 @@ augmentation for large language models.
 🏆 Prof. Lim received the <strong>2026 KIISE/IEEE-CS Young Computer Researcher Award</strong>.
 </div>
 
+<div class="news-item">
 <span class="news-date">2026.12</span>
 🎉 Our paper on <strong>KV cache translation across heterogeneous LLMs</strong>
-was accepted to <em>ICLR 2027</em>.
+was accepted to <em><a href="https://iclr.cc/Conferences/2027">ICLR 2027</a></em>.
 </div>
 
 <div class="news-item">
 <span class="news-date">2026.12</span>
 🎉 Our paper on <strong>traffic forecasting robust to aperiodicity</strong>
-was presented at <em>NeurIPS 2026</em>.
+was presented at <em><a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a></em>.
 </div>
 
 <div class="news-item">
@@ -327,20 +328,27 @@ was accepted to <em><a href="https://www.comsoc.org/publications/journals/ieee-t
 <div class="news-item">
 <span class="news-date">2026.11</span>
 🎉 Our paper on <strong>retrieval strategies for GraphRAG</strong>
-was accepted to <em>EACL 2027 Findings</em>.
+was accepted to <em><a href="https://2027.eacl.org/">EACL 2027 Findings</a></em>.
 </div>
 
 <div class="news-item">
 <span class="news-date">2026.11</span>
 🎉 Our paper on <strong>structural clustering for weighted networks</strong>
-was accepted to <em>WSDM 2027</em>.
+was accepted to <em><a href="https://www.wsdm-conference.org/2027/">WSDM 2027</a></em>.
 </div>
 
 <div class="news-item">
 <span class="news-date">2026.11</span>
 🎉 Our paper on <strong>few-shot learning on text-attributed graphs</strong>
-was presented at <em>CIKM 2026</em>.
+was presented at <em><a href="https://cikm2026.diag.uniroma1.it/">CIKM 2026</a></em>.
 </div>
+
+<!-- 이전 News -->
+
+<details class="news-more">
+<summary>Show more</summary>
+
+<div class="news-more-content">
 
 <div class="news-item">
 <span class="news-date">2026.08</span>
@@ -350,25 +358,25 @@ was presented at <em>CIKM 2026</em>.
 <div class="news-item">
 <span class="news-date">2026.07</span>
 🎉 Our paper on <strong>uncertainty quantification for GNNs</strong>
-was presented at <em>ICML 2026</em>.
+was presented at <em><a href="https://icml.cc/Conferences/2026">ICML 2026</a></em>.
 </div>
 
 <div class="news-item">
 <span class="news-date">2026.07</span>
 🎉 Two papers on <strong>GraphRAG</strong> and
-<strong>recommendation</strong> were presented at <em>SIGIR 2026</em>.
+<strong>recommendation</strong> were presented at <em><a href="https://sigir2026.org/">SIGIR 2026</a></em>.
 </div>
 
 <div class="news-item">
 <span class="news-date">2026.03</span>
 🎉 Our paper on <strong>visual token pruning for multimodal LLMs</strong>
-was presented at <em>WACV 2026</em>.
+was presented at <em><a href="https://wacv.thecvf.com/Conferences/2026">WACV 2026</a></em>.
 </div>
 
 <div class="news-item">
 <span class="news-date">2026.02</span>
 🎉 Our paper on <strong>LLM-enhanced graph representation learning</strong>
-was presented at <em>WSDM 2026</em>.
+was presented at <em><a href="https://wsdm-conference.org/2026/">WSDM 2026</a></em>.
 </div>
 
 <div class="news-item">
@@ -383,13 +391,6 @@ and <strong>Hyewon</strong> on completing her M.S.!
 was published in <em><a href="https://www.sciencedirect.com/journal/expert-systems-with-applications">ESWA</a></em>
 (SCIE, JCR Top 6%).
 </div>
-
-<!-- 이전 News -->
-
-<details class="news-more">
-<summary>Show more</summary>
-
-<div class="news-more-content">
 
 <div class="news-item">
 <span class="news-date">2025.11</span>
@@ -406,7 +407,7 @@ in the <em><a href="https://alibaba-international-cikm2025.github.io/">CIKM 2025
 <div class="news-item">
 <span class="news-date">2025.11</span>
 🎉 Two papers on <strong>fair graph learning</strong> and
-<strong>signed community detection</strong> were presented at <em>CIKM 2025</em>.
+<strong>signed community detection</strong> were presented at <em><a href="https://cikm2025.org/">CIKM 2025</a></em>.
 </div>
 
 <div class="news-item">
@@ -425,13 +426,13 @@ on completing their Ph.D. degrees!
 <div class="news-item">
 <span class="news-date">2025.06</span>
 🎉 Our paper on <strong>zero-shot industrial anomaly segmentation</strong>
-was presented at <em>PAKDD 2025</em>.
+was presented at <em><a href="https://www.pakdd2025.org/">PAKDD 2025</a></em>.
 </div>
 
 <div class="news-item">
 <span class="news-date">2025.03</span>
 🎉 Our paper on <strong>in-context learning in text-attributed graphs</strong>
-was presented at <em>EDBT 2025</em>.
+was presented at <em><a href="https://edbticdt2025.upc.edu/">EDBT 2025</a></em>.
 </div>
 
 <div class="news-item">
