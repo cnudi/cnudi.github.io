@@ -303,7 +303,7 @@ augmentation for large language models.
 
 <div class="news-item">
 <span class="news-date">2026.12</span>
-🏆 Prof. Lim received the <strong>2026 KIISE/IEEE-CS Young Computer Researcher Award</strong>.
+🏆 Prof. Lim received the <strong><a href="https://www.kiise.or.kr/academy/main/getContent.fa?content_no=79&MENU_ID=060700#none">2026 KIISE/IEEE-CS Young Computer Researcher Award</a></strong>.
 </div>
 
 <div class="news-item">
