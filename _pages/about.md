@@ -302,6 +302,18 @@ augmentation for large language models.
 <!-- 항상 보이는 최신 News -->
 
 <div class="news-item">
+<span class="news-date">2026.12</span>
+🎉 Our paper on <strong>KV cache translation across heterogeneous LLMs</strong>
+was accepted to <em>ICLR 2027</em>.
+</div>
+
+<div class="news-item">
+<span class="news-date">2026.12</span>
+🎉 Our paper on <strong>traffic forecasting robust to aperiodicity</strong>
+was presented at <em>NeurIPS 2026</em>.
+</div>
+
+<div class="news-item">
 <span class="news-date">2026.11</span>
 🎉 Our paper on <strong>learning for heterogeneous graphs</strong>
 was accepted to <em><a href="https://www.comsoc.org/publications/journals/ieee-tnse">IEEE TNSE</a></em>
@@ -321,15 +333,9 @@ was accepted to <em>WSDM 2027</em>.
 </div>
 
 <div class="news-item">
-<span class="news-date">2026.09</span>
-🎉 Our paper on <strong>traffic forecasting robust to aperiodicity</strong>
-was accepted to <em>NeurIPS 2026</em>.
-</div>
-
-<div class="news-item">
-<span class="news-date">2026.08</span>
+<span class="news-date">2026.11</span>
 🎉 Our paper on <strong>few-shot learning on text-attributed graphs</strong>
-was accepted to <em>CIKM 2026</em>.
+was presented at <em>CIKM 2026</em>.
 </div>
 
 <div class="news-item">
