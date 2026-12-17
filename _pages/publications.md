@@ -162,16 +162,6 @@ author_profile: true
 
 <div class="pub-item">
 
-<div class="pub-title">[C] (Work on KV cache translation)</div>
-
-<div class="pub-authors"><span class="dilab-author">Jin-woo Lee</span>, <span class="dilab-author">Minkyung Song</span>†, <span class="dilab-author">Junghyun Oh</span>†, <span class="dilab-author">Seunghoon Han</span>, Gwangseon Jang, <span class="dilab-author">Soyoung Park</span>, and <span class="dilab-author">Sungsu Lim</span></div>
-
-<div class="pub-venue">Top-tier Conference · Regular Paper · Submitted</div>
-
-</div>
-
-<div class="pub-item">
-
 <div class="pub-title">[C] (Work on recommendation via Mixture-of Experts)</div>
 
 <div class="pub-authors"><span class="dilab-author">Minkyung Song</span>, <span class="dilab-author">Jin-woo Lee</span>*, and <span class="dilab-author">Sungsu Lim</span>*</div>
@@ -185,6 +175,16 @@ author_profile: true
 <div class="pub-section">2027+</div>
 
 <div class="pub-item">
+
+<div class="pub-item">
+
+<div class="pub-title">[C] (Work on KV cache translation)</div>
+
+<div class="pub-authors"><span class="dilab-author">Jin-woo Lee</span>, <span class="dilab-author">Minkyung Song</span>†, <span class="dilab-author">Junghyun Oh</span>†, <span class="dilab-author">Seunghoon Han</span>, Gwangseon Jang, <span class="dilab-author">Soyoung Park</span>, and <span class="dilab-author">Sungsu Lim</span></div>
+
+<div class="pub-venue">ICLR 2027 · Regular Paper · Acceptance Rate: ~24%</div>
+
+</div>
 
 <div class="pub-item">
 
