@@ -303,6 +303,10 @@ augmentation for large language models.
 
 <div class="news-item">
 <span class="news-date">2026.12</span>
+🏆 Prof. Lim received the <strong>2026 KIISE/IEEE-CS Young Computer Researcher Award</strong>.
+</div>
+
+<span class="news-date">2026.12</span>
 🎉 Our paper on <strong>KV cache translation across heterogeneous LLMs</strong>
 was accepted to <em>ICLR 2027</em>.
 </div>
