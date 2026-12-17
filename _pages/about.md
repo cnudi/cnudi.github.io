@@ -356,8 +356,8 @@ was presented at <em><a href="https://icml.cc/Conferences/2026">ICML 2026</a></e
 
 <div class="news-item">
 <span class="news-date">2026.07</span>
-🎉 Two papers on <strong>GraphRAG</strong> and
-<strong>recommendation</strong> were presented at <em><a href="https://sigir2026.org/">SIGIR 2026</a></em>.
+🎉 Two papers on <strong>reranking for GraphRAG</strong> and
+<strong>graph recommendation</strong> were presented at <em><a href="https://sigir2026.org/">SIGIR 2026</a></em>.
 </div>
 
 <!-- 이전 News -->
