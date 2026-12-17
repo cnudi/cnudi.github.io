@@ -401,7 +401,7 @@ in the <em><a href="https://alibaba-international-cikm2025.github.io/">CIKM 2025
 <div class="news-item">
 <span class="news-date">2025.11</span>
 🏆 DILAB won <strong>2nd Place</strong> in the
-<em>ScienceON AI Challenge 2025</em>.
+<em><a href="https://cikm2025.org/program/workshops">ScienceON AI Challenge 2025</a></em>.
 </div>
 
 <div class="news-item">
