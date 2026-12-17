@@ -343,13 +343,6 @@ was accepted to <em><a href="https://www.wsdm-conference.org/2027/">WSDM 2027</a
 was presented at <em><a href="https://cikm2026.diag.uniroma1.it/">CIKM 2026</a></em>.
 </div>
 
-<!-- 이전 News -->
-
-<details class="news-more">
-<summary>Show more</summary>
-
-<div class="news-more-content">
-
 <div class="news-item">
 <span class="news-date">2026.08</span>
 🎓 Congratulations to <strong>Soyoung</strong> on completing her Ph.D.!
@@ -366,6 +359,13 @@ was presented at <em><a href="https://icml.cc/Conferences/2026">ICML 2026</a></e
 🎉 Two papers on <strong>GraphRAG</strong> and
 <strong>recommendation</strong> were presented at <em><a href="https://sigir2026.org/">SIGIR 2026</a></em>.
 </div>
+
+<!-- 이전 News -->
+
+<details class="news-more">
+<summary>Show more</summary>
+
+<div class="news-more-content">
 
 <div class="news-item">
 <span class="news-date">2026.03</span>
