@@ -303,7 +303,13 @@ augmentation for large language models.
 
 <div class="news-item">
 <span class="news-date">2026.12</span>
-🏆 Prof. Lim received the <strong><a href="https://www.kiise.or.kr/academy/main/getContent.fa?content_no=79&MENU_ID=060700#none">2026 KIISE/IEEE-CS Young Computer Researcher Award</a></strong>.
+🏆 Prof. Lim received the <strong><a href="https://www.kiise.or.kr/academy/main/getContent.fa?content_no=79&MENU_ID=060700#none">2026 KIISE/IEEE-CS Young Computer Researcher Award</a></strong> (젊은정보과학자상).
+</div>
+
+<div class="news-item">
+<span class="news-date">2026.12</span>
+🎉 Five short papers on <strong>GraphRAG</strong>, <strong>recommendation</strong>, <strong>clustering</strong>, and <strong>anomaly detection</strong>
+were accepted to <em><a href="https://www.wsdm-conference.org/2027/">WSDM 2027</a></em>.
 </div>
 
 <div class="news-item">
@@ -320,14 +326,14 @@ was presented at <em><a href="https://neurips.cc/Conferences/2026">NeurIPS 2026<
 
 <div class="news-item">
 <span class="news-date">2026.11</span>
-🎉 Our paper on <strong>learning for heterogeneous graphs</strong>
+🎉 Our paper on <strong>hyperbolic contrastive learning for heterogeneous graphs</strong>
 was accepted to <em><a href="https://www.comsoc.org/publications/journals/ieee-tnse">IEEE TNSE</a></em>
 (SCIE, JCR Top 3%).
 </div>
 
 <div class="news-item">
 <span class="news-date">2026.11</span>
-🎉 Our paper on <strong>retrieval strategies for GraphRAG</strong>
+🎉 Our short paper on <strong>retrieval strategies for GraphRAG</strong>
 was accepted to <em><a href="https://2027.eacl.org/">EACL 2027 Findings</a></em>.
 </div>
 
@@ -339,7 +345,7 @@ was accepted to <em><a href="https://www.wsdm-conference.org/2027/">WSDM 2027</a
 
 <div class="news-item">
 <span class="news-date">2026.11</span>
-🎉 Our paper on <strong>few-shot learning on text-attributed graphs</strong>
+🎉 Our short paper on <strong>few-shot node classification on text-attributed graphs</strong>
 was presented at <em><a href="https://cikm2026.diag.uniroma1.it/">CIKM 2026</a></em>.
 </div>
 
@@ -356,8 +362,8 @@ was presented at <em><a href="https://icml.cc/Conferences/2026">ICML 2026</a></e
 
 <div class="news-item">
 <span class="news-date">2026.07</span>
-🎉 Two papers on <strong>reranking for GraphRAG</strong> and
-<strong>graph recommendation</strong> were presented at <em><a href="https://sigir2026.org/">SIGIR 2026</a></em>.
+🎉 Two short papers on <strong>reranking for GraphRAG</strong> and
+<strong>conformity-aware recommendation</strong> were presented at <em><a href="https://sigir2026.org/">SIGIR 2026</a></em>.
 </div>
 
 <!-- 이전 News -->
@@ -375,7 +381,7 @@ was presented at <em><a href="https://wacv.thecvf.com/Conferences/2026">WACV 202
 
 <div class="news-item">
 <span class="news-date">2026.02</span>
-🎉 Our paper on <strong>LLM-enhanced graph representation learning</strong>
+🎉 Our short paper on <strong>LLM-enhanced citation networks</strong>
 was presented at <em><a href="https://wsdm-conference.org/2026/">WSDM 2026</a></em>.
 </div>
 
@@ -406,7 +412,7 @@ in the <em><a href="https://alibaba-international-cikm2025.github.io/">CIKM 2025
 
 <div class="news-item">
 <span class="news-date">2025.11</span>
-🎉 Two papers on <strong>fair graph learning</strong> and
+🎉 Two short papers on <strong>fair graph learning</strong> and
 <strong>signed community detection</strong> were presented at <em><a href="https://cikm2025.org/">CIKM 2025</a></em>.
 </div>
 
