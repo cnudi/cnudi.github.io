@@ -86,6 +86,15 @@ author_profile: true
 A collection of moments from conferences and activities with DILAB members.
 </p>
 
+<div class="photo-section">KSC 2026</div>
+
+<div class="photo-meta">Gyeongju, Korea · December 2026</div>
+
+<div class="photo-grid">
+  <img src="/images/photos/ksc-2026-1.jpg" alt="KSC 2026">
+</div>
+
+
 <div class="photo-section">Catching Up with DILAB Alumni</div>
 
 <div class="photo-meta">Daejeon, Korea · November-December 2026</div>
