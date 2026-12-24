@@ -91,7 +91,9 @@ A collection of moments from conferences and activities with DILAB members.
 <div class="photo-meta">Gyeongju, Korea · December 2026</div>
 
 <div class="photo-grid">
+  <img src="/images/photos/ksc-2026-0.jpg" alt="KSC 2026">
   <img src="/images/photos/ksc-2026-1.jpg" alt="KSC 2026">
+  <img src="/images/photos/ksc-2026-2.jpg" alt="KSC 2026">
 </div>
 
 
