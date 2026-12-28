@@ -92,6 +92,8 @@ author_profile: true
 
 <div class="pub-more-content">
 
+<div class="pub-item">
+
 <div class="pub-title">[J] Beyond Direct AI Exposure: Measuring Network-Mediated Labor Risk Through Multilayer Occupational Networks</div>
 
 <div class="pub-authors"><span class="dilab-author">Soyoung Park</span>†, <span class="dilab-author">Junghyun Oh</span>†, <span class="dilab-author">Minkyung Song</span>, <span class="dilab-author">Jin-woo Lee</span>, Jincheul Jang, and <span class="dilab-author">Sungsu Lim</span>*</div>
@@ -100,13 +102,17 @@ author_profile: true
 
 </div>
 
+<div class="pub-item">
+
 <div class="pub-title">[J] Real Authors, Wrong Papers: How LLMs Stitch References Together</div>
 
-<div class="pub-authors"><span class="dilab-author">Jaewook Seol</span>, Hyejin Lee, and <span class="dilab-author">Sungsu Lim</span>*</div>
+<div class="pub-authors"><span class="dilab-author">Jaewook Seol</span>, Hyejin Lee*, and <span class="dilab-author">Sungsu Lim</span>*</div>
 
 <div class="pub-venue">IEEE Access, Submitted</div>
 
 </div>
+
+<div class="pub-item">
 
 <div class="pub-title">[J] Conformal Prediction Sets for Root Cause Localization on System Graphs</div>
 
@@ -123,6 +129,16 @@ author_profile: true
 <div class="pub-authors"><span class="dilab-author">Soohwan Jeong</span>, <span class="dilab-author">Jongmin Park</span>, Susik Yoon*, and <span class="dilab-author">Sungsu Lim</span>*</div>
 
 <div class="pub-venue">IEEE Access, In Preparation</div>
+
+</div>
+
+<div class="pub-item">
+
+<div class="pub-title">[J] Forecast Value and Decision Regret in Renewable Energy Bidding: Evidence from a Settlement Digital Twin of the Jeju Electricity Market</div>
+
+<div class="pub-authors"><span class="dilab-author">Jun-Sung Kim</span>, Siyeon Kim, <span class="dilab-author">Sungsu Lim</span>*, and Junhyuk Kong</div>
+
+<div class="pub-venue">Sustainability, Under Review</div>
 
 </div>
 
