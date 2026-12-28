@@ -100,6 +100,22 @@ author_profile: true
 
 </div>
 
+<div class="pub-title">[J] Real Authors, Wrong Papers: How LLMs Stitch References Together</div>
+
+<div class="pub-authors"><span class="dilab-author">Jaewook Seol</span>, Hyejin Lee, and <span class="dilab-author">Sungsu Lim</span>*</div>
+
+<div class="pub-venue">IEEE Access, Under Review</div>
+
+</div>
+
+<div class="pub-title">[J] Conformal Prediction Sets for Root Cause Localization on System Graphs</div>
+
+<div class="pub-authors"><span class="dilab-author">Soyoung Park</span> and <span class="dilab-author">Sungsu Lim</span>*</div>
+
+<div class="pub-venue">IEEE Access, Under Review</div>
+
+</div>
+
 <div class="pub-item">
 
 <div class="pub-title">[J] GLaD: Global and Label-aware Document Modeling with Heterogeneous Graphs for Multi-Label Text Classification</div>
