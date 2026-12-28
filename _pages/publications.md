@@ -104,7 +104,7 @@ author_profile: true
 
 <div class="pub-authors"><span class="dilab-author">Jaewook Seol</span>, Hyejin Lee, and <span class="dilab-author">Sungsu Lim</span>*</div>
 
-<div class="pub-venue">IEEE Access, Under Review</div>
+<div class="pub-venue">IEEE Access, Submitted</div>
 
 </div>
 
