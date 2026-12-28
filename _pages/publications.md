@@ -136,7 +136,7 @@ author_profile: true
 
 <div class="pub-title">[J] Forecast Value and Decision Regret in Renewable Energy Bidding: Evidence from a Settlement Digital Twin of the Jeju Electricity Market</div>
 
-<div class="pub-authors"><span class="dilab-author">Jun-Sung Kim</span>, Siyeon Kim, <span class="dilab-author">Sungsu Lim</span>*, and Junhyuk Kong</div>
+<div class="pub-authors"><span class="dilab-author">Jun-Sung Kim</span>, Siyeon Kim, <span class="dilab-author">Sungsu Lim</span>*, and Junhyuk Kong*</div>
 
 <div class="pub-venue">Sustainability, Under Review</div>
 
