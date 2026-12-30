@@ -90,8 +90,6 @@ author_profile: true
 
 </div>
 
-<div class="pub-more-content">
-
 <div class="pub-item">
 
 <div class="pub-title">[J] Beyond Direct AI Exposure: Measuring Network-Mediated Labor Risk Through Multilayer Occupational Networks</div>
@@ -297,6 +295,8 @@ author_profile: true
 </div>
 
 <div class="pub-section">2026</div>
+
+<div class="pub-item">
 
 <div class="pub-title">[C25] SIMBAD: Spatio-Temporal Traffic Forecasting Robust to Aperiodicity</div>
 
@@ -1036,7 +1036,7 @@ author_profile: true
 
 <div class="pub-venue">SIGMETRICS 2013 Workshop on Mathematical Performance Modeling and Analysis (MAMA)</div>
 
-
+</div>
 
 <div class="pub-section">Domestic Publications</div>
 
